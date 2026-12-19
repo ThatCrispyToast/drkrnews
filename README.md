@@ -111,4 +111,5 @@ pages set a strict Content-Security-Policy, so also add the new origin to
 
 Interface and behavior reverse-engineered from Wayne Larsen's
 [hckrnews.com](https://hckrnews.com/). Not affiliated with hckrnews.com or
-Y Combinator. Code is [MIT licensed](LICENSE).
+Y Combinator. Code is licensed under
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE).
